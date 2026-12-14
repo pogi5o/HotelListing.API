@@ -1,0 +1,45 @@
+@HotelListing.API_HostAddress = https://localhost:7016
+
+
+###
+
+GET {{HotelListing.API_HostAddress}}/api/hotels
+
+###
+
+POST {{HotelListing.API_HostAddress}}/api/hotels
+Content-Type: application/json
+
+{
+    "id": 4,
+    "name": "Barcelo Maya",
+    "address": "789 Oak St",
+    "rating": 4.2
+}
+
+###
+
+@id=1
+DELETE {{HotelListing.API_HostAddress}}/api/hotels/{{id}}
+
+###
+
+GET {{HotelListing.API_HostAddress}}/api/hotels/{{id}}
+
+###
+
+GET {{HotelListing.API_HostAddress}}/api/hotels/{{id}}
+
+###
+
+PUT {{HotelListing.API_HostAddress}}/api/hotels/{{id}}
+Content-Type: application/json
+
+{
+    "id": 4,
+    "name": "Iditayo Maya",
+    "address": "789 Oak St",
+    "rating": 4.2
+}
+
+###
